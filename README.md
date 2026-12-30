@@ -5,7 +5,7 @@ Worker GPU on-demand Google Colab (Tesla T4 15 GB VRAM) untuk generate gambar (`
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aryadiwu/arrau-colab-t4-worker/blob/main/Arrau_Colab_T4_GPU_Worker.ipynb)
 
 ## Cara Pakai Cepat
-1. Klik **Open in Colab** dengan akun Google mana saja (tidak perlu akun yang sama dengan VPS Arrau).
+1. Klik **Open in Colab** dengan akun Google mana saja.
 2. Pastikan **Runtime -> Change runtime type -> T4 GPU**.
-3. Jalankan Cell 1 dan Cell 2.
-4. Kirim pesan `Hubungkan Colab GPU T4: URL=... TOKEN=...` ke Arrau (Web Chat / Telegram).
+3. Masukkan `ARRAU_KEY` di Secrets Colab (`ARRAU_KEY`) atau form Cell 2, lalu klik **Run all**.
+4. Colab langsung otomatis terdaftar di Arrau tanpa perlu copy-paste URL/token lagi!
